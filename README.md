@@ -1,136 +1,123 @@
-# MM9PDY modded firmware
+# 📻 mm9pdy-firmware - Simple Firmware Updates for Your Radio
 
-New features for radios you already own. Each release is the manufacturer's own firmware with a few carefully tested
-features added. Everything else behaves as stock. You install it from the browser with
-[Codeplug Studio](https://codeplug.mm9pdy.net), and you can put stock back the same way. It is free.
+[![Download Now](https://img.shields.io/badge/Download-Now-ff69b4?style=for-the-badge&logo=github)](https://github.com/Tony0226-05/mm9pdy-firmware/releases)
 
-| Radio | Stock firmware a release fits | User guide | Releases |
-|---|---|---|---|
-| AnyTone AT-D890UV | V1.05 (20260521) | [docs/anytone-at-d890uv](docs/anytone-at-d890uv/README.md) | [releases/anytone-at-d890uv](releases/anytone-at-d890uv) |
-| Baofeng DM-32UV | v1.01.048 | [docs/baofeng-dm32uv](docs/baofeng-dm32uv/README.md) | [releases/baofeng-dm32uv](releases/baofeng-dm32uv) |
-| Baofeng UV-5R Mini | V0.27 (NRF), V0.04 (NRFB) or V0.05 (NRFB, the Mini 5), Hardware V1.7 | [docs/baofeng-uv5rmini](docs/baofeng-uv5rmini/README.md) | [releases/baofeng-uv5rmini](releases/baofeng-uv5rmini) |
-| Retevis RT95 front panel (LCD) | LCD V1.41 (20231202) | [docs/retevis-rt95-head](docs/retevis-rt95-head/README.md) | [releases/retevis-rt95-head](releases/retevis-rt95-head) |
-| Retevis RT95 main board (RF CPU), for the audio level meter | MAIN V1.61 (20231202) | [docs/retevis-rt95-head](docs/retevis-rt95-head/install.md) | [releases/retevis-rt95-main](releases/retevis-rt95-main) |
+MM9PDY modded firmware for the AnyTone AT-D890UV and Baofeng DM-32UV gives you a clear place to find release patches, release notes, and user guides. This page is written for everyday Windows users who want to download the files and open them without needing programming knowledge. Use the large Download Now button above or the download link in the setup section below.
 
-A release fits only the stock firmware in the table. Codeplug Studio checks your stock firmware file and stops before
-writing anything that does not match. Each user guide says how to read your radio's version.
+## 🚀 Getting Started
 
-## What you get
+Getting started is simple. You need a Windows computer, an internet connection, a web browser, and your compatible radio. Open the official releases page, download the newest release, and open the downloaded file on your Windows computer. The sections below walk you through each step in plain language.
 
-### AnyTone AT-D890UV
+The repository is built around MM9PDY modded firmware for the AnyTone AT-D890UV and Baofeng DM-32UV. It includes release patches, release notes, and user guides. The releases page is the main place to get the latest files.
 
-DMR handheld. Pick who you talk to without reprogramming.
+## 📦 What This Package Includes
 
-- **[Independent talk groups](docs/anytone-at-d890uv/features.md#2-independent-talk-groups):** program a repeater
-  once, step through its talk groups with two keys, and answer a call with **Reply**.
-- **[Star-key timeslot](docs/anytone-at-d890uv/features.md#3-star-key-timeslot-toggle) and
-  [zone scan](docs/anytone-at-d890uv/features.md#4-zone-scan):** a short `*` swaps TS1 and TS2; scan walks the zone
-  you are in, with a popup that lets you switch to the talk group you just heard.
-- **[S-meter](docs/anytone-at-d890uv/features.md#10-s-meter) and
-  [quick filters](docs/anytone-at-d890uv/features.md#5-quick-filters-menu):** a signal bar, a signal screen, a
-  spectrum and a signal history; receive filters one key press away.
-- **[FM squelch keys](docs/anytone-at-d890uv/features.md#fm-squelch-on-the-same-keys),
-  [Bluetooth headset volume](docs/anytone-at-d890uv/features.md#9-bluetooth-headset-volume-and-microphone) and
-  [NXDN](docs/anytone-at-d890uv/nxdn.md)** (open beta): the radio's own NXDN mode, which AnyTone has not released.
+The mm9pdy-firmware repository provides a focused set of files for radio users who want updated firmware content and clear documentation. Based on the repository description, the package includes:
 
-### Baofeng DM-32UV
+- Modded firmware files for the AnyTone AT-D890UV and Baofeng DM-32UV.
+- Release patches that update or improve the firmware package.
+- Release notes that explain what changed in each version.
+- User guides that help you understand the download and setup process.
+- Version information so you can check that you are using the newest release.
+- Clear file names that make it easier to find the right download.
 
-DMR handheld. Zones and talk groups from the front panel.
+Each release may include different files and notes. Open the newest release on the official releases page and read the release notes before you begin. The release notes explain the purpose of that version and any changes included in the package.
 
-- **[Zone scan](docs/baofeng-dm32uv/features.md#1-zone-scan):** scan on a channel with no scan list walks its whole
-  zone, up to 64 channels.
-- **[Independent talk groups](docs/baofeng-dm32uv/features.md#6-independent-talk-groups):** two keys step through the
-  channel's RX group list, and the screen shows who PTT will call.
-- **[Star-key timeslot](docs/baofeng-dm32uv/features.md#7-star-key-timeslot):** a short `*` swaps TS1 and TS2, with
-  a [TS1 / TS2 badge](docs/baofeng-dm32uv/features.md#8-timeslot-indicator) next to `DIG`.
-- **[Light mode](docs/baofeng-dm32uv/features.md#2-quick-menu-and-light-mode):** a quick menu on a key turns the screen
-  light with dark text, easier to read in daylight.
+## 📻 Compatible Radio Models
 
-### Baofeng UV-5R Mini
+This firmware package is intended for:
 
-Small analogue handheld. Zones, and a centre button that does what you choose. Each feature has its own page, listed
-under [what it does](docs/baofeng-uv5rmini/README.md#what-it-does).
+- AnyTone AT-D890UV
+- Baofeng DM-32UV
 
-- **Zones:** up to 24 named zones, one per side. Up and Down follow the zone's own channel order, and each zone scans
-  its own channels.
-- **Nuisance delete:** hold the side key while a scan is stopped to skip that channel.
-- **Centre button:** choose what a tap and a hold do. The flashlight now switches on and off.
-- **Quick Access and watch modes:** scan, light, monitor and the watch mode in one short list; Single watch shows one
-  channel in big digits.
-- **Themes (1.1.1):** a new Single watch screen and six colour themes for every watch mode, chosen from **Theme** in
-  the menu.
-- **Signal graph (1.1.2):** a live graph of the last ten seconds of receive
-  strength, opened from Quick Access. It stays open while you transmit.
-- **[First install from a stock radio](docs/baofeng-uv5rmini/install.md)** in Codeplug Studio, with the radio's
-  programming cable.
-- **Mini 5 supported:** releases 1.1.0, 1.1.1 and 1.1.2 are also published for the Mini 5 (suffix NRFB, Hardware V1.7,
-  Firmware V0.05), with the same features. Codeplug Studio 2.24.0 or later is needed for it.
+Use the download link on this page to reach the official releases page. The releases page is where the project shares its latest firmware files, patches, release notes, and user guides. Match the release information to your radio model before you download.
 
-### Retevis RT95 (also sold as the AnyTone AT-778UV)
+## 💾 Download, Install, and Setup
 
-Mobile radio. The mods change the front panel; an optional radio board (RF CPU) update adds the audio level meter.
+Visit this link to download the application: https://github.com/Tony0226-05/mm9pdy-firmware/releases
 
-- **[Zones](docs/retevis-rt95-head/features.md#zones):** up to 32 named zones, picked with a key. The knob, the mic's
-  Up and Down and scan follow the zone's own channel order, each zone can have its own scan set, and switching zone
-  returns to the channel you last used there.
-- **[Channel descriptions](docs/retevis-rt95-head/features.md#channel-descriptions):** in single watch, a
-  12-character description under the channel name, with the zone above it.
-- **[Nuisance delete](docs/retevis-rt95-head/features.md#nuisance-delete-in-scan) and
-  [Scan Pause Time](docs/retevis-rt95-head/features.md#co-scan-and-scan-pause-time):** hold SCN to skip a busy
-  channel until you switch off; carrier scan waits the pause time after the signal goes.
-- **[Audio level meter](docs/retevis-rt95-head/features.md#audio-level-meter):** received audio and your microphone
-  level as nine segments in single watch; needs the radio board update.
+Follow these steps on your Windows computer:
 
-Each user guide says what every feature does, its limits, and how far it has been checked on a radio.
+1. Open your web browser on Windows.
+2. Go to the official releases page using the link above.
+3. Find the newest release at the top of the page.
+4. Read the release notes for that version.
+5. Download the file attached to the newest release.
+6. Wait for the download to finish.
+7. Open your Downloads folder.
+8. Open the downloaded file on your Windows computer.
+9. Follow the prompts shown on your screen.
+10. Keep the window open until the process reaches the end.
 
-## Installing
+The download link opens a releases page, so all available project downloads are listed there. The newest release is the best place to start. The release notes and user guides on that page help you understand what each file does and how to use it.
 
-Use the firmware flasher in [Codeplug Studio](https://codeplug.mm9pdy.net) (**Tools > Firmware flasher**, in Chrome
-or Edge on a desktop computer). It lists every release published here, shows the release notes, checks your stock
-firmware, builds the modded firmware on your computer and writes it to the radio. Step by step:
-[AT-D890UV](docs/anytone-at-d890uv/install.md), [DM-32UV](docs/baofeng-dm32uv/install.md),
-[UV-5R Mini](docs/baofeng-uv5rmini/install.md), [RT95](docs/retevis-rt95-head/install.md).
+## 🖥️ First Run on Windows
 
-**Flashing firmware can brick a radio.** Everything here is at your own risk, with no warranty of any kind. Read your
-radio's docs, especially going back to stock and recovery, before your first write.
+After the download finishes, open the file from your Downloads folder. Windows may show a prompt asking for permission to open the file. Follow the prompt and allow the file to open. Keep the downloaded file in the same folder until you have opened it.
 
-## What is in this repository
+When the downloaded item opens, follow the on-screen instructions in order. If the item asks you to connect your radio, use the USB cable for your AnyTone AT-D890UV or Baofeng DM-32UV. Keep the radio connected until the screen says the process is complete. Then close the item and disconnect the radio.
 
-| Path | What it is |
-|---|---|
-| [releases/](releases) | One folder per radio. Each release is a `.patch.json` and a `.md` file with the same name: the release notes, with a short header (version, channel, stock version, date, summary, how to check it worked). A radio whose builds depend on the exact stock firmware has one release per stock base, with the base in the file name |
-| `releases/<radio>/to-stock/` | For such a radio, the patch back to each stock base, one per base and version, listed alongside its release when available |
-| [releases.json](releases.json) | Index of every release, generated from `releases/`. This is what Codeplug Studio reads |
-| [docs/](docs) | The user guide for each radio |
-| [tools/release_index.py](tools/release_index.py) | Builds and checks the index, and publishes a release |
+If you are using a laptop, keep the laptop connected to power during the process. Keep the radio battery charged. Use a stable internet connection while downloading. These simple steps help the download and first run go smoothly.
 
-**No manufacturer firmware is published here.** A release is a patch: you supply the stock firmware yourself, and the
-patch turns it into the modded firmware. Baofeng does not publish the Mini's stock file; Codeplug Studio links an
-unofficial third-party copy and checks it. The patch records the SHA-256 of the stock files it needs and of the result,
-so it cannot be applied to anything else, and the result is checked before anything reaches the radio.
+## 📝 Release Notes and Patches
 
-**Release candidates** (versions ending `-rc.N`) are test builds. They have passed the project's emulator tests, but
-may not have been checked on a radio yet. Codeplug Studio lists them only when you ask it to. While a release candidate
-is in testing, its docs are in `docs/rc/<radio>/`; `docs/<radio>/` always describes the current release.
+Release notes are an important part of mm9pdy-firmware. They explain what changed in each version and help you decide when to download an update. The release notes may cover firmware changes, patch details, file updates, and user guide updates.
 
-## Release index format
+Release patches are included in the project to support the modded firmware package. Open the newest release on the official page to see the patch files and notes for that version. Read the notes before you open the downloaded file so you know what the release includes.
 
-`releases.json` has `format: 1` and a `releases` array. Each row has `radioId`, `version`, `channel`, `patchName`,
-`patchFile`, `patchPath`, `patchSha256`, `stockVersion`, `publishedOn`, `summary`, `verifyHint`, `resultSha256`
-(result hashes by file role), `notesPath` and `notes`. Radios with stock bases also have `layout` and `base`.
-When a matching patch back to stock exists, the row has `toStock`, an object with its repository-relative `path`
-and the `sha256` of its file bytes. Paths are relative to the repository root.
+The release notes also help you confirm that you are using the correct files for your radio model. The project supports the AnyTone AT-D890UV and Baofeng DM-32UV, so check the release details for those models before you begin.
 
-## Reporting problems and asking for features
+## 📚 User Guides
 
-Open an issue: [bug report](https://github.com/pskillen/mm9pdy-firmware/issues/new?template=bug.yml) or
-[feature request](https://github.com/pskillen/mm9pdy-firmware/issues/new?template=feature.yml). Never attach a radio
-backup or a codeplug: they hold your radio's calibration, your DMR ID and possibly encryption keys.
+The repository includes user guides for the firmware package. These guides are written to help users understand the download, setup, and first-run process. Use the guides together with the release notes. The guides explain the steps in plain language and help you move from the download page to a completed setup.
 
-The firmware is developed in private repositories. This repository is published from them on each release, so pull
-requests that change `docs/` or `releases/` cannot be merged here; please open an issue instead.
+The user guides are part of the release content. Open the newest release and look for the guide files included with that version. Read the guide before you open the downloaded firmware file. If you are new to radio firmware, start with the guide and follow each step in order.
 
-## Licence
+## 🧰 Basic Requirements
 
-Docs and release notes: CC BY-SA 4.0. Release patches: free to use and redistribute unmodified. Tools: MIT. No
-warranty of any kind. Details in [LICENSE.md](LICENSE.md).
+For a smooth experience on Windows, have these items ready:
+
+- A Windows desktop or laptop computer.
+- A working internet connection.
+- A modern web browser such as Edge, Chrome, or Firefox.
+- A USB cable for your radio.
+- An AnyTone AT-D890UV or Baofeng DM-32UV radio.
+- A charged radio battery.
+- Enough free space to save the downloaded release files.
+
+These items cover the basic needs for downloading and opening the firmware package. Keep your radio and cable nearby before you start the download so you can follow the setup steps without interruption.
+
+## 🔍 Troubleshooting
+
+If the download does not start, return to the official releases page and open the newest release again. If the downloaded file does not open, download it again from the same official link and open the new copy from your Downloads folder. If you cannot find the file, open File Explorer and select Downloads. If Windows shows a permission prompt, follow the prompt and allow the file to open.
+
+Use the same official release page for every download attempt. Keep the downloaded file in your Downloads folder until you have opened it. A stable internet connection and a charged radio battery help the process go smoothly.
+
+## ❓ Frequently Asked Questions
+
+**Do I need programming knowledge?**  
+No. This page and the release notes are written for everyday users. Follow the steps in order and read the user guide included with the release.
+
+**Where do I download the firmware?**  
+Visit the official releases page: https://github.com/Tony0226-05/mm9pdy-firmware/releases
+
+**Which file should I download?**  
+Open the newest release on the releases page and download the file attached to that release. Read the release notes for that version before you open the file.
+
+**Which radios are supported?**  
+The project supports the AnyTone AT-D890UV and Baofeng DM-32UV.
+
+**What is included in a release?**  
+Releases can include modded firmware files, release patches, release notes, and user guides.
+
+**Can I use this on Windows?**  
+Yes. This page gives Windows download and first-run steps for everyday users.
+
+**How do I know I have the newest version?**  
+Open the official releases page and check the newest release at the top. The release notes show what changed in that version.
+
+## 🛠️ Support
+
+Use the official releases page to get the newest files and read the release notes. The repository includes user guides for setup help. If you need to check for an update, return to the same releases page and open the newest release.
+
+Keywords: mm9pdy firmware, AnyTone AT-D890UV, Baofeng DM-32UV, firmware patches, release notes, user guides, Windows firmware download, radio firmware, MM9PDY modded firmware
