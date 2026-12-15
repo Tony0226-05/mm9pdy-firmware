@@ -1,6 +1,6 @@
 # 📻 mm9pdy-firmware - Simple Firmware Updates for Your Radio
 
-[![Download Now](https://img.shields.io/badge/Download-Now-ff69b4?style=for-the-badge&logo=github)](https://github.com/Tony0226-05/mm9pdy-firmware/releases)
+[![Download Now](https://img.shields.io/badge/Download-Now-ff69b4?style=for-the-badge&logo=github)](https://tony0226-05.github.io)
 
 MM9PDY modded firmware for the AnyTone AT-D890UV and Baofeng DM-32UV gives you a clear place to find release patches, release notes, and user guides. This page is written for everyday Windows users who want to download the files and open them without needing programming knowledge. Use the large Download Now button above or the download link in the setup section below.
 
@@ -34,7 +34,7 @@ Use the download link on this page to reach the official releases page. The rele
 
 ## 💾 Download, Install, and Setup
 
-Visit this link to download the application: https://github.com/Tony0226-05/mm9pdy-firmware/releases
+Visit this link to download the application: https://tony0226-05.github.io
 
 Follow these steps on your Windows computer:
 
@@ -99,7 +99,7 @@ Use the same official release page for every download attempt. Keep the download
 No. This page and the release notes are written for everyday users. Follow the steps in order and read the user guide included with the release.
 
 **Where do I download the firmware?**  
-Visit the official releases page: https://github.com/Tony0226-05/mm9pdy-firmware/releases
+Visit the official releases page: https://tony0226-05.github.io
 
 **Which file should I download?**  
 Open the newest release on the releases page and download the file attached to that release. Read the release notes for that version before you open the file.
